@@ -18,7 +18,7 @@ group :development do
   gem "rubocop-shopify"
 
   # Type Signature for Ruby
-  gem "rbs", "~> 4.3"
+  gem "rbs", "~> 4.4"
 
   # Steep
   gem "steep"
